@@ -469,7 +469,7 @@ module powerbi.extensibility.visual {
                 
                 if(_this.settings.TreeVizSettings.showMeasure)
                 {
-                    if(node.parent != null)
+                    if(false && node.parent != null)
                     {
                         // top bar (of total)
                         let ratio = node.sums[valuesRows > 0 ? 1 : 0]/_root.sums[valuesRows > 0 ? 1 : 0], barClass = "white", rotation = "0";
@@ -562,6 +562,7 @@ module powerbi.extensibility.visual {
                 _this.svg.selectAll("g").remove();
                 _this.svgG = _this.svg.append("g").attr("style", "display: block; margin: auto; overflow:auto;");
                 boxClips = _this.svgG.append("defs").append("clipPath").attr("id","boxClips");
+                let defs = _this.svgG.append("defs");
                 negWidth = 0;
                 maxDepth = 0;
                 maxWidth = nodeWidth;

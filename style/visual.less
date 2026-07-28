@@ -20,12 +20,24 @@
 }
 
 .percentage {
-    visibility: hidden;
-    fill: white;
+    visibility: hidden !important;
 }
 
-.box:hover .percentage {visibility: visible; }
-.box:hover .value {visibility: hidden; }
+.box:hover .percentage {
+    visibility: hidden !important;
+}
+
+.box:hover .value {
+    visibility: visible !important;
+}
+
+// .percentage {
+//     visibility: hidden;
+//     fill: white;
+// }
+
+// .box:hover .percentage {visibility: visible; }
+// .box:hover .value {visibility: hidden; }
 .box:hover {visibility: visible; }
 
 .fullGreen {fill: #4EF046; }
