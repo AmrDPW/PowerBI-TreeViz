@@ -130,7 +130,45 @@
           "solid": { "color": true }
         }
       }
+    },"eastColor": {
+  "displayName": "EAST",
+  "type": {
+    "fill": {
+      "solid": {
+        "color": true
+      }
     }
+  }
+},
+"westColor": {
+  "displayName": "WEST",
+  "type": {
+    "fill": {
+      "solid": {
+        "color": true
+      }
+    }
+  }
+},"partialInColor": {
+  "displayName": "PARTIAL IN",
+  "type": {
+    "fill": {
+      "solid": {
+        "color": true
+      }
+    }
+  }
+},
+"partialOutColor": {
+  "displayName": "PARTIAL OUT",
+  "type": {
+    "fill": {
+      "solid": {
+        "color": true
+      }
+    }
+  }
+}
   }
 },
         "dataPoint": {

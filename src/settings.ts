@@ -38,6 +38,9 @@ export class VisualSettings extends DataViewObjectsParser {
         public mskColor: string = "#0078D4";
         public hlcColor: string = "#000000";
 
+        public eastColor: string = "#00A86B"; 
+        public westColor: string = "#0EA5E9"; 
+
         public inColor: string = "#F28C28";
         public outColor: string = "#6B46C1";
 

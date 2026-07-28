@@ -121,6 +121,21 @@ module powerbi.extensibility.visual {
         tmpNodex.color = _this.settings.BrandColors.insideColor;
         break;
 
+    case "EAST":
+        tmpNodex.color = _this.settings.BrandColors.eastColor;
+    break;
+
+    case "WEST":
+        tmpNodex.color = _this.settings.BrandColors.westColor;
+    break;
+
+    case "PARTIAL IN":
+        tmpNodex.color = _this.settings.BrandColors.partialInColor;
+    break;
+
+    case "PARTIAL OUT":
+        tmpNodex.color = _this.settings.BrandColors.partialOutColor;
+    break;
     default:
         tmpNodex.color = colorPalette.getColor(tmpNodex.data).value;
 }
