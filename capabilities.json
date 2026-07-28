@@ -1,0 +1,159 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Category Data",
+            "name": "category",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Measure Data",
+            "name": "measure",
+            "kind": "Measure"
+        }
+    ],
+    "objects": {
+        "TreeVizSettings": {
+            "displayName": "TreeViz settings",
+            "properties": {
+                "showMeasure": {
+                    "displayName": "Show measure",
+                    "type": {
+                        "bool": true 
+                    }
+                },
+                "showLimit": {
+                    "displayName": "Children limit",
+                    "type": {
+                        "numeric": true 
+                    }
+                },
+                "defaultDrillDown": {
+                    "displayName": "Default DrillDown",
+                    "type": {
+                        "numeric": true    
+                    }
+                },
+                "drillBlank": {
+                    "displayName": "Drill into blanks",
+                    "type": {
+                        "bool": true 
+                    }
+                },
+                "drillEmpty": {
+                    "displayName": "Drill into empty",
+                    "type": {
+                        "bool": true 
+                    }
+                }
+            }
+        },
+        "TreeVizFormat": {
+            "displayName": "TreeViz formatting",
+            "properties": {
+                "boxbg": {
+                    "displayName": "Box background",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "lines": {
+                    "displayName": "Lines",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "rx": {
+                    "displayName": "Smaller radius",
+                    "type": {
+                        "numeric": true 
+                    }
+                },
+                "Rx": {
+                    "displayName": "Bigger radius",
+                    "type": {
+                        "numeric": true 
+                    }
+                }
+            }
+        },
+        "dataPoint": {
+            "displayName": "Data colors",
+            "properties": {
+                "defaultColor": {
+                    "displayName": "Default color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+
+                "showAllDataPoints": {
+                    "displayName": "Show all",
+                    "type": {
+                        "bool": true
+                    }
+                },
+                "fill": {
+                    "displayName": "Fill",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "fillRule": {
+                    "displayName": "Color saturation",
+                    "type": {
+                        "fill": {}
+                    }
+                },
+                 "fontSize": {
+                    "displayName": "Text Size",
+                    "type": {
+                        "formatting": {
+                            "fontSize": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "dataViewMappings": [
+        {
+            "categorical": {
+                "categories": {
+                    "for": {
+                        "in": "category"
+                    },
+                    "dataReductionAlgorithm": {
+                        "top": {
+                            "count": 10000
+                        }
+                    }
+                },
+                "values": {
+                    "select": [
+                        {
+                            "bind": {
+                                "to": "measure"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}
