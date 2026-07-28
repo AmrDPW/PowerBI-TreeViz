@@ -1,9 +1,27 @@
 //.boxbg {fill: blue;  stroke: grey; fill-opacity: 0.1; }
 .box {width: 100px; height: 60px; }
 
-.box text {text-anchor: middle; font-size: 15px; }
-.boxhead {font-weight:bold; }
-.percentage {visibility: hidden; }
+.box text {
+    text-anchor: middle;
+    font-size: 15px;
+    fill: white;
+}
+
+.boxhead {
+    font-weight: bold;
+    fill: white;
+}
+
+.value {
+    fill: white;
+    font-weight: 600;
+}
+
+.percentage {
+    visibility: hidden;
+    fill: white;
+}
+
 .box:hover .percentage {visibility: visible; }
 .box:hover .value {visibility: hidden; }
 .box:hover {visibility: visible; }
