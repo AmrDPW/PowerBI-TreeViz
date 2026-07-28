@@ -6,6 +6,7 @@ export class VisualSettings extends DataViewObjectsParser {
     public TreeVizSettings: TreeVizSettings = new TreeVizSettings();
     public TreeVizFormat: TreeVizFormat = new TreeVizFormat();
     public DataPoint: DataPointSettings = new DataPointSettings();
+    public BrandColors: BrandColors = new BrandColors();
 }
     export class TreeVizSettings {
       // Show measures and bars
@@ -32,4 +33,19 @@ export class VisualSettings extends DataViewObjectsParser {
       }
 
       export class DataPointSettings {public fill: string = "#01B8AA";}
+
+      export class BrandColors {
+        public mskColor: string = "#0078D4";
+        public hlcColor: string = "#000000";
+
+        public inColor: string = "#F28C28";
+        public outColor: string = "#6B46C1";
+
+        public insideColor: string = "#8B5CF6";
+
+        public partialInColor: string = "#EC4899";
+        public partialOutColor: string = "#DC2626";
+
+        public outsideColor: string = "#D4A017";
+    }
 }

@@ -83,7 +83,56 @@
                     }
                 }
             }
-        },
+        },"BrandColors": {
+  "displayName": "Brand Colors",
+  "properties": {
+
+    "mskColor": {
+      "displayName": "MSK",
+      "type": {
+        "fill": {
+          "solid": { "color": true }
+        }
+      }
+    },
+
+    "hlcColor": {
+      "displayName": "HLC",
+      "type": {
+        "fill": {
+          "solid": { "color": true }
+        }
+      }
+    },
+
+    "inColor": {
+      "displayName": "IN",
+      "type": {
+        "fill": {
+          "solid": { "color": true }
+        }
+      }
+    },
+
+    "outColor": {
+      "displayName": "OUT",
+      "type": {
+        "fill": {
+          "solid": { "color": true }
+        }
+      }
+    },
+
+    "insideColor": {
+      "displayName": "INSIDE",
+      "type": {
+        "fill": {
+          "solid": { "color": true }
+        }
+      }
+    }
+  }
+},
         "dataPoint": {
             "displayName": "Data colors",
             "properties": {

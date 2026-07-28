@@ -98,7 +98,32 @@ module powerbi.extensibility.visual {
                         if (push)
                         {
                             tmpNodex = new Nodex((categorical.categories[depth].values[i] === null ? "(Blank)" : categorical.categories[depth].values[i].toString()), p);
-                            tmpNodex.color = colorPalette.getColor(tmpNodex.data).value;
+                            //tmpNodex.color = colorPalette.getColor(tmpNodex.data).value;
+                            switch(tmpNodex.data.toUpperCase()) {
+
+    case "MSK":
+        tmpNodex.color = _this.settings.BrandColors.mskColor;
+        break;
+
+    case "HLC":
+        tmpNodex.color = _this.settings.BrandColors.hlcColor;
+        break;
+
+    case "IN":
+        tmpNodex.color = _this.settings.BrandColors.inColor;
+        break;
+
+    case "OUT":
+        tmpNodex.color = _this.settings.BrandColors.outColor;
+        break;
+
+    case "INSIDE":
+        tmpNodex.color = _this.settings.BrandColors.insideColor;
+        break;
+
+    default:
+        tmpNodex.color = colorPalette.getColor(tmpNodex.data).value;
+}
                             if (depth == maxRows-1)
                             {
                                 tmpNodex.sums[0] = 1;
